@@ -1,0 +1,3 @@
+C:/Users/lenov/Documents/entorno_test/build/CMakeFiles/entorno_test.dir
+C:/Users/lenov/Documents/entorno_test/build/CMakeFiles/edit_cache.dir
+C:/Users/lenov/Documents/entorno_test/build/CMakeFiles/rebuild_cache.dir
